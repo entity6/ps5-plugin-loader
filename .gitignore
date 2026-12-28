@@ -1,0 +1,32 @@
+# Build outputs
+ploader.elf
+*.elf
+*.o
+*.d
+
+# Runtime logs
+*.log
+
+# Local backups and temporary files
+*.prev-build
+*.bak
+*~
+
+# Local editor/formatting config (not part of the release)
+.clang-format
+.clangd
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local notes and scratch (not part of the release)
+docs/
+utils/

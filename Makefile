@@ -5,7 +5,10 @@ else
 endif
 
 ELF     := ploader.elf
-SOURCES := main.cpp
+SOURCES := main.cpp common.cpp config.cpp process.cpp deps.cpp remote.cpp \
+           sandbox.cpp target.cpp cusa.cpp ppsa.cpp service.cpp \
+           padhook.cpp padhook_mem.cpp padhook_module.cpp padhook_stage.cpp \
+           padhook_stub.cpp padhook_loader.cpp
 CXXFLAGS += -std=c++17 -Wall -Wextra -O2 -g
 LDFLAGS  +=
 

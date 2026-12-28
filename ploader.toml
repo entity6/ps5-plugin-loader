@@ -3,15 +3,15 @@ timeout_s = 60
 expose_data = true
 
 [[plugin]]
-title = "CUSA01234"
-path = "myplugin.sprx"
+title = "CUSA00000"
+path = "example.sprx"
 delay_ms = 1000
 inject = true
-main_thread = false
+blocking = false
 
 [[plugin]]
-title = "CUSA56789"
-path = "myplugin2.sprx"
+title = "PPSA00000"
+path = "example.prx"
 delay_ms = 1000
 inject = true
-main_thread = true
+blocking = false
